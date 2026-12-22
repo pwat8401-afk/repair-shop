@@ -1,0 +1,19 @@
+# ไฟล์ตั้งค่าที่มีรหัสผ่าน Gmail และฐานข้อมูล ห้ามขึ้น GitHub
+config.php
+
+# ไลบรารีที่ติดตั้งด้วย Composer (คนอื่นติดตั้งเองได้ด้วย composer install)
+vendor/
+
+# รูปที่ผู้ใช้อัปโหลด (มีรูปเครื่องของลูกค้า)
+uploads/*
+!uploads/.htaccess
+
+# ไฟล์ทดสอบที่ไม่ต้องใช้แล้ว
+test_db.php
+test_mail.php
+
+# ไฟล์ของระบบปฏิบัติการและโปรแกรม
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

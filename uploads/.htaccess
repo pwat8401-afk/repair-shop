@@ -1,0 +1,5 @@
+# กันไม่ให้ไฟล์ที่อัปโหลดมาถูกรันเป็นโค้ด PHP
+<FilesMatch "\.(php|phtml|phar|php\d)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
